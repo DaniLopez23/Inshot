@@ -1,0 +1,59 @@
+# R specific
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj
+
+# R package build artifacts
+*.tar.gz
+*.zip
+src/*.o
+src/*.so
+src/*.dll
+
+# R checks / tests
+/*.Rcheck/
+vignettes/*.html
+vignettes/*.pdf
+
+# Documentation
+/docs/
+
+# renv / packrat
+renv/
+renv.lock
+packrat/
+
+# Shiny
+rsconnect/
+shinyapps/
+
+# Data files (adjust if you want to track data)
+inst/app/data/*.csv
+inst/app/data/*.xlsx
+inst/app/data/*.xls
+inst/app/data/*.rds
+inst/app/data/*.RData
+
+# Compiled / cached
+__pycache__/
+*.py[cod]
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment / secrets
+.env
+.Renviron
+secrets.R
+config.private.yml
+
+# Logs
+*.log
+
+# Private Data
+inst/app/data/ 
